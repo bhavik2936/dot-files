@@ -1,2 +1,9 @@
+# use ruby's specified version and gemset if exists
+[[ "`pwd`" != "$HOME" ]] && [[ -f "./.ruby-version" ]] || [[ -f "./.ruby-gemset" ]] && cd .
+
 # use specified version of npm if exists
 [[ "`pwd`" != "$HOME" ]] && [[ -f "./.nvmrc" ]] && nvm use --silent
+
+# Force fzf-tab to use Tab and Shift-Tab for multi-selection toggle
+zstyle ':fzf-tab:*' fzf-bindings 'tab:toggle+down' 'shift-tab:toggle+up'
+zstyle ':fzf-tab:*' use-fzf-default-opts yes

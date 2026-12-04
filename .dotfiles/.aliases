@@ -1,6 +1,12 @@
+# open .zshrc in vscode
+alias zshconfig="code ~/.zshrc"
+
 # Print each PATH entry on a separate line
 alias path="echo -e ${PATH//:/$'\n'}"
 # Reload the shell (i.e. invoke as a login shell)
 alias reload="exec ${SHELL} -l"
 # Clear screen shorthand
 alias cls="clear"
+
+# evaluates to git clone upon pasting a git URL suffixing with .git
+alias -s git="git clone"
