@@ -1,5 +1,8 @@
-# nvm export
-export NVM_DIR="$HOME/.nvm"
+# nvm export w.r.t. Ubuntu OS
+# export NVM_DIR="$HOME/.nvm"
+# nvm export w.r.t. Mac OS
+# export NVM_DIR="$(brew --prefix nvm)"
+
 NVM_PATHS="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin"
 
 export FZF_COMPLETION_OPTS="--multi"

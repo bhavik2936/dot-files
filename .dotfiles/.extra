@@ -1,5 +1,5 @@
 # use ruby's specified version and gemset if exists
-[[ "`pwd`" != "$HOME" ]] && [[ -f "./.ruby-version" ]] || [[ -f "./.ruby-gemset" ]] && cd .
+# [[ "`pwd`" != "$HOME" ]] && [[ -f "./.ruby-version" ]] || [[ -f "./.ruby-gemset" ]] && cd .
 
 # use specified version of npm if exists
-[[ "`pwd`" != "$HOME" ]] && [[ -f "./.nvmrc" ]] && nvm use --silent
+# [[ "`pwd`" != "$HOME" ]] && [[ -f "./.nvmrc" ]] && nvm use --silent
