@@ -1,0 +1,5 @@
+# oh-my-zsh plugin settings: sourced before oh-my-zsh, which reads them while loading its plugins
+
+# fzf-tab plugin: Tab and Shift-Tab toggle multi-selection
+# zstyle ':fzf-tab:*' fzf-bindings 'tab:toggle+down' 'shift-tab:toggle+up'
+# zstyle ':fzf-tab:*' use-fzf-default-opts yes
