@@ -1,5 +1,5 @@
 # Configured for fzf
-# [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+# (( $+commands[fzf] )) && source <(fzf --zsh)
 
 # Loads nvm and bash_completion
 # [[ -s "$NVM_DIR/nvm.sh" ]] && source "$NVM_DIR/nvm.sh"
